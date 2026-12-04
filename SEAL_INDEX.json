@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e482-oel-fresh-salt-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/",
+   "decision_id": "fd_d302be93faa340d382d63dca",
+   "ip_flagged": 0,
+   "merkle_root": "28b3fef145e461b8cfe719bebce6cba1ddccbaa748ef1178762d49be98abe674",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000001014",
+   "seal_number": 1014,
+   "sealed_at": "2026-11-30T11:42:30Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)"
+  }
+ }
+}

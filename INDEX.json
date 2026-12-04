@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e482-oel-fresh-salt-2026-11-30",
+  "seal": "OMEGA-000001014",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T11:42:30Z",
+  "sealed_merkle_root": "28b3fef145e461b8cfe719bebce6cba1ddccbaa748ef1178762d49be98abe674",
+  "root_matches": true,
+  "study_verdict": "OPEN_ENDED_LINEAGE_SUPPORTED"
+ }
+]

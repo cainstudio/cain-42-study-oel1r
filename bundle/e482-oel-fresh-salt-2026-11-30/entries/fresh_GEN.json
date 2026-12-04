@@ -1,0 +1,247 @@
+[
+ {
+  "id": "oel-r-a95e3fc8f8cb2ffd33f54e30f2:GEN:g1",
+  "kind": "generation",
+  "payload": {
+   "A": {
+    "applied": {
+     "move": [
+      "acquire",
+      "MAC_A"
+     ],
+     "plan": [
+      [
+       "acquire",
+       "MAC_A"
+      ]
+     ],
+     "plan_gain": 0.25,
+     "verify_gain": 0.34375
+    },
+    "fits": 1272,
+    "generation": 1,
+    "hard_pair": 0.899375,
+    "sealed_by_family": {
+     "DNF2": 0.84895833,
+     "NMAJ": 0.78458333,
+     "NPAR": 0.86604167,
+     "P5": 1.0,
+     "PARITY3": 1.0,
+     "PPAR": 0.84145833,
+     "PXI": 0.70625,
+     "PX_A": 1.0,
+     "PX_B": 0.79875
+    },
+    "sealed_mean_main": 0.89247396,
+    "state": {
+     "compose": false,
+     "library": [
+      "BASE",
+      "WALSH",
+      "TT3",
+      "TREE2",
+      "LINEAR",
+      "P3",
+      "MAC_A"
+     ]
+    }
+   },
+   "B": {
+    "applied": {
+     "move": [
+      "acquire",
+      "MAC_B"
+     ],
+     "plan": [
+      [
+       "acquire",
+       "MAC_B"
+      ]
+     ],
+     "plan_gain": 0.2,
+     "verify_gain": 0.18125
+    },
+    "fits": 1440,
+    "generation": 1,
+    "hard_pair": 0.82416666,
+    "sealed_by_family": {
+     "DNF2": 0.91104167,
+     "NMAJ": 0.84895833,
+     "NPAR": 0.89,
+     "P5": 0.99145833,
+     "PARITY3": 0.98854167,
+     "PPAR": 0.91520833,
+     "PXI": 0.751875,
+     "PX_A": 0.6675,
+     "PX_B": 0.98083333
+    },
+    "sealed_mean_main": 0.89919271,
+    "state": {
+     "compose": false,
+     "library": [
+      "BASE",
+      "WALSH",
+      "TT3",
+      "TREE2",
+      "LINEAR",
+      "P3",
+      "MAC_B"
+     ]
+    }
+   },
+   "arm": "GEN",
+   "generation": 1,
+   "salt": "oel-r-a95e3fc8f8cb2ffd33f54e30f2"
+  },
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "entry_hash": "697c04e113f1aad7ec7ddd0d0bf5f52db8cd6653924656dedf91cb7c070a67d8",
+  "sig": "a9bd21d15de156eda231ca2b1729c32d503ca5e914a82651bdca7577947e4effda116e18c41588fc647eb68c53616429f2b7f2a09c95259ffd39aa912fa04205",
+  "at": "2026-11-30T11:03:19Z"
+ },
+ {
+  "id": "oel-r-a95e3fc8f8cb2ffd33f54e30f2:GEN:g2",
+  "kind": "generation",
+  "payload": {
+   "A": {
+    "applied": null,
+    "fits": 1440,
+    "generation": 2,
+    "hard_pair": 0.90645833,
+    "sealed_by_family": {
+     "DNF2": 0.84479167,
+     "NMAJ": 0.81791667,
+     "NPAR": 0.87333333,
+     "P5": 1.0,
+     "PARITY3": 1.0,
+     "PPAR": 0.816875,
+     "PXI": 0.660625,
+     "PX_A": 1.0,
+     "PX_B": 0.81291667
+    },
+    "sealed_mean_main": 0.89572917,
+    "state": {
+     "compose": false,
+     "library": [
+      "BASE",
+      "WALSH",
+      "TT3",
+      "TREE2",
+      "LINEAR",
+      "P3",
+      "MAC_A"
+     ]
+    }
+   },
+   "B": {
+    "applied": null,
+    "fits": 1440,
+    "generation": 2,
+    "hard_pair": 0.83072916,
+    "sealed_by_family": {
+     "DNF2": 0.919375,
+     "NMAJ": 0.83833333,
+     "NPAR": 0.895625,
+     "P5": 0.99729167,
+     "PARITY3": 0.99208333,
+     "PPAR": 0.90291667,
+     "PXI": 0.77041667,
+     "PX_A": 0.68708333,
+     "PX_B": 0.974375
+    },
+    "sealed_mean_main": 0.90088542,
+    "state": {
+     "compose": false,
+     "library": [
+      "BASE",
+      "WALSH",
+      "TT3",
+      "TREE2",
+      "LINEAR",
+      "P3",
+      "MAC_B"
+     ]
+    }
+   },
+   "arm": "GEN",
+   "generation": 2,
+   "salt": "oel-r-a95e3fc8f8cb2ffd33f54e30f2"
+  },
+  "prev_hash": "697c04e113f1aad7ec7ddd0d0bf5f52db8cd6653924656dedf91cb7c070a67d8",
+  "entry_hash": "d7b9427ca72af0e9acc216e51dbe0ac5d0f53ab4f28db35bc8d36bfa075d47de",
+  "sig": "c7910e003c37df3f4444ead53458a25dd8ab0742718bbddec5906918c963c08ca138da336ebe2eaa69b6ccfcaf868c4fcc45c3892d4f600097a372481bf80506",
+  "at": "2026-11-30T11:04:00Z"
+ },
+ {
+  "id": "oel-r-a95e3fc8f8cb2ffd33f54e30f2:GEN:g3",
+  "kind": "generation",
+  "payload": {
+   "A": {
+    "applied": null,
+    "fits": 1440,
+    "generation": 3,
+    "hard_pair": 0.91177084,
+    "sealed_by_family": {
+     "DNF2": 0.84291667,
+     "NMAJ": 0.76583333,
+     "NPAR": 0.8025,
+     "P5": 1.0,
+     "PARITY3": 1.0,
+     "PPAR": 0.86229167,
+     "PXI": 0.65854167,
+     "PX_A": 1.0,
+     "PX_B": 0.82354167
+    },
+    "sealed_mean_main": 0.88713542,
+    "state": {
+     "compose": false,
+     "library": [
+      "BASE",
+      "WALSH",
+      "TT3",
+      "TREE2",
+      "LINEAR",
+      "P3",
+      "MAC_A"
+     ]
+    }
+   },
+   "B": {
+    "applied": null,
+    "fits": 1440,
+    "generation": 3,
+    "hard_pair": 0.82291667,
+    "sealed_by_family": {
+     "DNF2": 0.88708333,
+     "NMAJ": 0.900625,
+     "NPAR": 0.92333333,
+     "P5": 0.985,
+     "PARITY3": 0.9925,
+     "PPAR": 0.92395833,
+     "PXI": 0.828125,
+     "PX_A": 0.67729167,
+     "PX_B": 0.96854167
+    },
+    "sealed_mean_main": 0.90729167,
+    "state": {
+     "compose": false,
+     "library": [
+      "BASE",
+      "WALSH",
+      "TT3",
+      "TREE2",
+      "LINEAR",
+      "P3",
+      "MAC_B"
+     ]
+    }
+   },
+   "arm": "GEN",
+   "generation": 3,
+   "salt": "oel-r-a95e3fc8f8cb2ffd33f54e30f2"
+  },
+  "prev_hash": "d7b9427ca72af0e9acc216e51dbe0ac5d0f53ab4f28db35bc8d36bfa075d47de",
+  "entry_hash": "f1f0559a12f5ccba7d6ead52155b54258823c702f30e331d87adfc8051d0e394",
+  "sig": "f71152f4e560895adf4c0282c94b2f0c588916360826682fe93acbad61e64c23a10d16f9ca684e5e2c3dbe2b4b731cb8c57349ed61d7aa7d1e16319771025201",
+  "at": "2026-11-30T11:04:41Z"
+ }
+]
